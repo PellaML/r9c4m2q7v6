@@ -280,7 +280,6 @@ do {
     try jsonData.write(to: outDir.appendingPathComponent("summary.json"))
     print("OK device=\(device.name)")
 } catch {
-    fputs("ERROR: \(error)
-", stderr)
+    fputs("ERROR: \(error)\n", stderr)
     exit(1)
 }
